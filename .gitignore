@@ -1,0 +1,16 @@
+# Abaikan Virtual Environment
+.venv/
+venv/
+env/
+
+# Abaikan file cache Python
+__pycache__/
+*.py[cod]
+
+# Abaikan checkpoint jupyter notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Abaikan file sistem Mac/Windows
+.DS_Store
+Thumbs.db
