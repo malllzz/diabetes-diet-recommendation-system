@@ -167,6 +167,7 @@ if resources_loaded:
                     st.divider()
                     st.subheader("💡 Rekomendasi Alternatif Lebih Aman")
                     st.caption("Berikut adalah makanan dengan nutrisi paling mirip namun lebih aman:")
+                    st.caption("*(Catatan: Informasi nilai gizi berdasarkan sajian per 100 gram)*")
                     
                     for _, row in rekomen.iterrows():
                         with st. container():
@@ -230,6 +231,7 @@ if resources_loaded:
                     st.divider()
                     st.subheader("💡 Rekomendasi Alternatif Lebih Aman")
                     st. caption("Sistem mencarikan makanan di database yang nutrisinya mirip dengan input Anda, namun kategori AMAN:")
+                    st.caption("*(Catatan: Informasi nilai gizi berdasarkan sajian per 100 gram)*")
                     
                     for _, row in rekomen_manual.iterrows():
                         with st. container():
